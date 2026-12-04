@@ -30,6 +30,8 @@ Taste Router is a multi-page restaurant and café discovery website designed to 
 
 ## 🛠️ Technologies Used
 - HTML5
+- CSS3
+- JavaScript
 
 ## 🎯 Key Highlights
 - Multi-page website structure.
