@@ -1,75 +1,349 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>TASTEROUTER</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASTEROUTER - About Us</title>
+    <link rel="icon" href="logo.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="about-style.css">
 </head>
-<link rel="icon" href="logo.jpg">
-<body link="black" alink="blue" vlink="brown">
-<table align="left" width="90%">
-<tbody>
-   <tr>
-        <th><image src="logo.jpg"width="300" height="200"></th>
-		<th><a href="homepage.html">HOME</a></th>
-		<th><a href="res.html">RESTAURANTS</a></th>
-		<th><a href="cafe.html">CAFES</a></th>
-		<th><a href="about.html">ABOUT US</a></th>
-   </tr>
-</tbody>
-</table>
-<br><br><br><br><br>
-<br><br><br><br><br>
-<br><br><br><br>
-&nbsp;&nbsp;
-&nbsp;&nbsp;
-&nbsp;&nbsp;
-&nbsp;&nbsp;
-&nbsp;&nbsp;
-&nbsp;&nbsp;
-	        <h1>WELCOME TO</font><font size="6" color="saddlebrown" face="arial"> TASTEROUTER🍕</h1>
-			 <h1>🌍 About Us — </h1>
+<body>
 
-<font size="5" color="black" >Welcome to TASTEROUTER, your smart guide to discovering the<b> best restaurants, cafés, and food spots</b>, around you! 🍕☕
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo-container">
+            <img src="logo.jpg" alt="TasteRouter Logo" class="logo">
+            <span class="brand-name">TASTEROUTER 🍕</span>
+        </div>
 
+        <button class="menu-toggle" id="menuToggle">☰</button>
 
-<p>At TASTEROUTER, we make it simple to find, explore, and reach your favorite eating places — anytime, anywhere.
-No more searching endlessly — just type, click, and get the exact address and route to your next food destination.</p>
+        <nav class="nav-links" id="navLinks">
+            <a href="homepage.html">HOME</a>
+            <a href="res.html">RESTAURANTS</a>
+            <a href="cafe.html">CAFES</a>
+            <a href="about.html" class="active">ABOUT US</a>
+        </nav>
+    </header>
 
-<center><video controls poster="logo.jpg" width="80%" height="70%">
-<source src="lop.mp4"  type="video/mp4">
-</video></center>
+    <!-- Page Header -->
+    <section class="page-banner">
+        <h1>WELCOME TO <span>TASTEROUTER 🍕</span></h1>
+        <h2>🌍 About Us</h2>
+        <p>Your smart guide to discovering the <strong>best restaurants, cafés, and food spots</strong> around you! 🍕☕</p>
+    </section>
 
-<h2>🚀 Our Mission</h2>
+    <!-- Main About Content -->
+    <main class="about-container">
 
+        <!-- Intro Card -->
+        <section class="about-card">
+            <p class="lead-text">
+                At <strong>TASTEROUTER</strong>, we make it simple to find, explore, and reach your favorite eating places — anytime, anywhere. No more searching endlessly — just type, click, and get the exact address and route to your next food destination.
+            </p>
 
-<p>To make food discovery effortless.
-We aim to connect food lovers with nearby restaurants and cafés using accurate location details and easy navigation.</p>
+            <!-- Video Player -->
+            <div class="video-wrapper">
+                <video controls poster="logo.jpg">
+                    <source src="lop.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
 
+        <!-- Mission & Vision 2-Column Cards -->
+        <div class="two-col-grid">
+            <section class="about-card">
+                <h3>🚀 Our Mission</h3>
+                <p>
+                    To make food discovery effortless. We aim to connect food lovers with nearby restaurants and cafés using accurate location details and easy navigation.
+                </p>
+            </section>
 
-<h2>❤ Why People Love Test Router</h2>
-<ul>
+            <section class="about-card">
+                <h3>🌟 Our Vision</h3>
+                <p>
+                    To become India’s most trusted platform for food discovery and restaurant location guidance — making every bite closer to you!
+                </p>
+            </section>
+        </div>
 
-<li>🗺 Quick and reliable address finder</li>
+        <!-- Why People Love TasteRouter -->
+        <section class="about-card highlights-card">
+            <h3>❤️ Why People Love TasteRouter</h3>
+            <ul class="feature-list">
+                <li>🗺 Quick and reliable address finder</li>
+                <li>🍴 Discover trending cafés and local favorites</li>
+                <li>📍 Easy map-based navigation</li>
+                <li>🔍 Simple, clean, and user-friendly design</li>
+            </ul>
+            <p class="closing-note">
+                We believe good food deserves to be found easily — and TASTEROUTER is here to make that happen. Whether you’re planning a coffee date, a dinner night, or just exploring new spots, we’ll help you get there faster.
+            </p>
+            <p class="thank-you">
+                Thank you for trusting TASTEROUTER — Your journey to great food starts right here! 🍽️
+            </p>
+        </section>
 
-<li>🍴 Discover trending cafés and local favorites</li>
+    </main>
 
-<li>📍 Easy map-based navigation</li>
+    <!-- Footer -->
+    <footer>
+        <p>© <span id="year"></span> Tasterouter | Your trusted restaurant & café guide.</p>
+        <p>📞 Contact: info@tasterouter.com | 🌐 www.tasterouter.com</p>
+        <p>Follow us on Instagram & Facebook <strong>@Tasterouter</strong></p>
+    </footer>
 
-<li>🔍 Simple, clean, and user-friendly design</li></ul>
+    <script>// Footer mein automatic current year set karna
+document.getElementById("year").textContent = new Date().getFullYear();
 
-<p>We believe good food deserves to be found easily — and TASTEROUTER is here to make that happen. Whether you’re planning a coffee date, a dinner night, or just exploring new spots, we’ll help you get there faster.</p>
+// Mobile menu toggle
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
 
-<h2>🌟 Our Vision</h2>
-<p>To become India’s most trusted platform for food discovery and restaurant location guidance — making every bite closer to you!</p>
-<font size="4">Thank you for trusting TASTEROUTER —
-Your journey to great food starts right here! 🍽</font>
-<br><br>
-<table  width="100%" height="30%">
-    <tbody>
-	   <tr bgcolor="black">
-	        <th><font size="5" color="white">© 2025 Tasterouter | Your trusted restaurant & café guide.  
-📞 Contact: info@tasterouter.com | 🌐 www.tasterouter.com  
-Follow us on Instagram & Facebook @Tasterouter</font><th>
-	   </tr>
-	<tbody>
-</table>
+menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+});</script>
 </body>
+<style>
+	* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #FAF7F2;
+    color: #3E2723;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFFFFF;
+    padding: 10px 5%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.brand-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #8B4513;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #3E2723;
+    font-weight: 600;
+    font-size: 0.92rem;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #D84315;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 1.6rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #3E2723;
+}
+
+/* Banner */
+.page-banner {
+    background: linear-gradient(135deg, #4E342E, #8D4004);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.page-banner h1 {
+    font-size: 2.1rem;
+    margin-bottom: 6px;
+}
+
+.page-banner h1 span {
+    color: #FFCC80;
+}
+
+.page-banner h2 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.page-banner p {
+    font-size: 1rem;
+    color: #FFF3E0;
+}
+
+/* Main Content */
+.about-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.about-card {
+    background: #FFFFFF;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
+.lead-text {
+    font-size: 1.05rem;
+    color: #3E2723;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/* Video */
+.video-wrapper {
+    max-width: 760px;
+    margin: 0 auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.video-wrapper video {
+    width: 100%;
+    height: auto;
+    display: block;
+    background-color: #000000;
+}
+
+/* Mission & Vision Grid */
+.two-col-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.about-card h3 {
+    font-size: 1.3rem;
+    color: #8B4513;
+    margin-bottom: 12px;
+}
+
+.about-card p {
+    font-size: 0.96rem;
+    color: #5D4037;
+}
+
+/* Highlights List */
+.feature-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px;
+    margin: 16px 0 20px;
+}
+
+.feature-list li {
+    background-color: #FAF7F2;
+    padding: 12px 15px;
+    border-left: 4px solid #D84315;
+    border-radius: 8px;
+    font-size: 0.94rem;
+    font-weight: 500;
+    color: #3E2723;
+}
+
+.closing-note {
+    margin-bottom: 14px;
+}
+
+.thank-you {
+    font-weight: 600;
+    color: #8B4513;
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Footer */
+footer {
+    display: block;
+    width: 100%;
+    clear: both;
+    background-color: #1A120F;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 28px 20px;
+    margin-top: 50px;
+    font-size: 0.92rem;
+}
+
+footer p {
+    color: #FFFFFF;
+    margin-bottom: 6px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background-color: #FFFFFF;
+        padding: 18px;
+        box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+        text-align: center;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .page-banner h1 {
+        font-size: 1.65rem;
+    }
+
+    .about-card {
+        padding: 20px;
+    }
+}
+</style>
 </html>
