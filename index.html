@@ -1,56 +1,214 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>TASTEROUTER</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TASTEROUTER - Find Best Restaurants & Cafes</title>
+    <link rel="icon" href="logo.jpg">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- CSS File Link -->
+    <link rel="stylesheet" href="style.css">
 </head>
-<link rel="icon" href="logo.jpg">
-<body link="black" alink="blue" vlink="brown">
-<table align="left" width="90%">
-<tbody>
-   <tr>
-        <th><image src="logo.jpg"width="300" height="200"></th>
-		<th><a href="homepage.html">HOME</a></th>
-		<th><a href="res.html">RESTAURANTS</a></th>
-		<th><a href="cafe.html">CAFES</a></th>
-		<th><a href="about.html">ABOUT US</a></th>
-   </tr>
-</tbody>
-</table>
-<br><br><br><br><br>
-<br><br><br><br><br>
-<br><br><br><br>
-&nbsp;&nbsp;
-&nbsp;&nbsp;
-&nbsp;&nbsp;
-&nbsp;&nbsp;
-&nbsp;&nbsp;
-&nbsp;&nbsp;
-	         <h1>WELCOME TO</font><font size="6" color="saddlebrown" face="arial"> TASTEROUTER🍕</h1>
-			<marquee behavior="scroll" direction="left"> Find Best Restaurant And Cafes With Location</marquee>
-			<p>This website helps you find top-rated restaurant and cafes with exact location.</p>
-<table width="100%" height="70%">
-<tbody>
-   <tr>
-       <td><image src="22.jpg" width="750" height="400"></td>
-	   <td><image src="16.jpg" width="750" height="400"></td>
-   <tr>
-   <tr>
-       <td><image src="24.jpg" width="750" height="400"></td>
-	   <td><image src="20.jpg" width="750" height="400"></td>
-   <tr>
-</tbody>
-</table>
-<h1> About Tasterouter:</h1>
-<p>Tasterouter helps you explore the best restaurants and cozy cafés around your city.
-Whether you want a quick coffee break, a romantic dinner, or a hangout with friends
-we’ve got the perfect spot for you!</p>
-<table  width="100%" height="30%">
-    <tbody>
-	   <tr bgcolor="black">
-	        <th><font size="5" color="white">© 2025 Tasterouter | Your trusted restaurant & café guide.  
-📞 Contact: info@tasterouter.com | 🌐 www.tasterouter.com  
-Follow us on Instagram & Facebook @Tasterouter</font><th>
-	   </tr>
-	<tbody>
-</table>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo-container">
+            <img src="logo.jpg" alt="TasteRouter Logo" class="logo">
+            <span class="brand-name">TASTEROUTER</span>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="homepage.html" class="active">HOME</a>
+            <a href="res.html">RESTAURANTS</a>
+            <a href="cafe.html">CAFES</a>
+            <a href="about.html">ABOUT US</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>WELCOME TO <span>TASTEROUTER 🍕</span></h1>
+            <p>Find top-rated restaurants and cozy cafés around your city with exact locations.</p>
+            
+            <!-- Live Search Bar -->
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search café, restaurant, or vibe (e.g., coffee, dinner)...">
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section with Filter Buttons -->
+    <section class="gallery-section">
+        <div class="section-header">
+            <h2>Featured Spots</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="restaurant">Restaurants</button>
+                <button class="filter-btn" data-filter="cafe">Cafes</button>
+            </div>
+        </div>
+
+        <div class="cards-grid" id="cardsGrid">
+            <!-- Card 1 -->
+            <div class="card" data-category="restaurant" data-title="The Spice Route" data-desc="Authentic Indian & Continental dining with rooftop seating." data-location="https://maps.google.com">
+                <img src="22.jpg" alt="Restaurant Spot 1">
+                <div class="card-info">
+                    <span class="tag">Restaurant</span>
+                    <h3>The Spice Route</h3>
+                    <p>Perfect for family & romantic dinners.</p>
+                    <button class="view-btn">View Details</button>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card" data-category="cafe" data-title="Brew & Beans Café" data-desc="Artisanal coffee, fresh croissants, and peaceful Wi-Fi zone." data-location="https://maps.google.com">
+                <img src="16.jpg" alt="Cafe Spot 1">
+                <div class="card-info">
+                    <span class="tag">Café</span>
+                    <h3>Brew & Beans Café</h3>
+                    <p>Quick coffee break & cozy hangout vibe.</p>
+                    <button class="view-btn">View Details</button>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card" data-category="restaurant" data-title="Urban Bites Bistro" data-desc="Wood-fired pizzas, gourmet burgers, and live weekend music." data-location="https://maps.google.com">
+                <img src="24.jpg" alt="Restaurant Spot 2">
+                <div class="card-info">
+                    <span class="tag">Restaurant</span>
+                    <h3>Urban Bites Bistro</h3>
+                    <p>Top-rated Italian & street food fusion.</p>
+                    <button class="view-btn">View Details</button>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card" data-category="cafe" data-title="Mocha Corner" data-desc="Signature cold brews, cheesecakes, and aesthetic indoor seating." data-location="https://maps.google.com">
+                <img src="20.jpg" alt="Cafe Spot 2">
+                <div class="card-info">
+                    <span class="tag">Café</span>
+                    <h3>Mocha Corner</h3>
+                    <p>Best desserts and evening hangout spot.</p>
+                    <button class="view-btn">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (Placeholder - Update jab aap apna content bhejengi) -->
+    <section class="about-section" id="aboutSection">
+        <h2>About Tasterouter</h2>
+        <p>Tasterouter helps you explore the best restaurants and cozy cafés around your city. Whether you want a quick coffee break, a romantic dinner, or a hangout with friends, we’ve got the perfect spot for you!</p>
+    </section>
+
+    <!-- Popup Modal for Card Details -->
+    <div class="modal" id="detailModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <img id="modalImg" src="" alt="Place Preview">
+            <h3 id="modalTitle">Place Name</h3>
+            <p id="modalDesc">Place Description</p>
+            <a id="modalMapLink" href="#" target="_blank" class="map-btn">📍 Open in Google Maps</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© <span id="currentYear"></span> Tasterouter | Your trusted restaurant & café guide.</p>
+        <p>📞 Contact: info@tasterouter.com | 🌐 www.tasterouter.com</p>
+        <p class="socials">Follow us on Instagram & Facebook <strong>@Tasterouter</strong></p>
+    </footer>
+
+    <!-- JavaScript File Link -->
+    <script >// 1. Footer mein automatic current year set karna
+document.getElementById("currentYear").textContent = new Date().getFullYear();
+
+// 2. Mobile Hamburger Menu Toggle
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+});
+
+// 3. Category Filter Buttons (All / Restaurants / Cafes)
+const filterButtons = document.querySelectorAll(".filter-btn");
+const cards = document.querySelectorAll(".card");
+
+filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+        // Active class update karna
+        filterButtons.forEach(btn => btn.classList.remove("active"));
+        button.classList.add("active");
+
+        const filterValue = button.getAttribute("data-filter");
+
+        cards.forEach(card => {
+            const category = card.getAttribute("data-category");
+            if (filterValue === "all" || filterValue === category) {
+                card.style.display = "block";
+            } else {
+                card.style.display = "none";
+            }
+        });
+    });
+});
+
+// 4. Live Search Filter
+const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("keyup", () => {
+    const query = searchInput.value.toLowerCase();
+
+    cards.forEach(card => {
+        const text = card.innerText.toLowerCase();
+        if (text.includes(query)) {
+            card.style.display = "block";
+        } else {
+            card.style.display = "none";
+        }
+    });
+});
+
+// 5. Popup Modal (View Details button click)
+const modal = document.getElementById("detailModal");
+const modalImg = document.getElementById("modalImg");
+const modalTitle = document.getElementById("modalTitle");
+const modalDesc = document.getElementById("modalDesc");
+const modalMapLink = document.getElementById("modalMapLink");
+const closeModal = document.getElementById("closeModal");
+
+document.querySelectorAll(".view-btn").forEach(btn => {
+    btn.addEventListener("click", (e) => {
+        const card = e.target.closest(".card");
+        const imgSrc = card.querySelector("img").src;
+        const title = card.getAttribute("data-title");
+        const desc = card.getAttribute("data-desc");
+        const locationUrl = card.getAttribute("data-location");
+
+        modalImg.src = imgSrc;
+        modalTitle.textContent = title;
+        modalDesc.textContent = desc;
+        modalMapLink.href = locationUrl;
+
+        modal.style.display = "flex";
+    });
+});
+
+// Modal band karne ke liye
+closeModal.addEventListener("click", () => {
+    modal.style.display = "none";
+});
+
+window.addEventListener("click", (e) => {
+    if (e.target === modal) {
+        modal.style.display = "none";
+    }
+});</script>
 </body>
 </html>
