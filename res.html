@@ -10,7 +10,7 @@
 </head>
 <body>
 
-    <!-- Navigation Bar -->
+    
     <header class="navbar">
         <div class="logo-container">
             <img src="logo.jpg" alt="TasteRouter Logo" class="logo">
@@ -26,8 +26,6 @@
             <a href="about.html">ABOUT US</a>
         </nav>
     </header>
-
-    <!-- Page Header -->
     <section class="page-banner">
         <h1>RESTAURANTS 😋</h1>
         <p>Discover the best <span>RESTAURANTS</span> near you — just one click & find exact locations.</p>
@@ -37,7 +35,7 @@
         </div>
     </section>
 
-    <!-- Filter Controls -->
+    
     <section class="container">
         <div class="filter-bar">
             <h2>Explore All Restaurants</h2>
@@ -68,7 +66,7 @@
                 </div>
             </article>
 
-            <!-- 2. Kwality -->
+            
             <article class="res-card" data-budget="mid">
                 <img src="2.jpg" alt="Kwality">
                 <div class="res-body">
@@ -86,7 +84,7 @@
                 </div>
             </article>
 
-            <!-- 3. Biryani Blues -->
+        
             <article class="res-card" data-budget="low">
                 <img src="3.jpg" alt="Biryani Blues">
                 <div class="res-body">
@@ -104,7 +102,7 @@
                 </div>
             </article>
 
-            <!-- 4. Biryani By Kilo -->
+    
             <article class="res-card" data-budget="mid">
                 <img src="4.jpg" alt="Biryani By Kilo">
                 <div class="res-body">
@@ -122,7 +120,7 @@
                 </div>
             </article>
 
-            <!-- 5. Wow! Momo -->
+        
             <article class="res-card" data-budget="low">
                 <img src="5.jpg" alt="Wow! Momo">
                 <div class="res-body">
@@ -140,7 +138,7 @@
                 </div>
             </article>
 
-            <!-- 6. INOX CP -->
+            
             <article class="res-card" data-budget="low">
                 <img src="6.jpg" alt="INOX Connaught Place">
                 <div class="res-body">
@@ -158,7 +156,7 @@
                 </div>
             </article>
 
-            <!-- 7. Ophelia -->
+        
             <article class="res-card" data-budget="mid">
                 <img src="7.jpg" alt="Ophelia">
                 <div class="res-body">
@@ -176,7 +174,7 @@
                 </div>
             </article>
 
-            <!-- 8. Royal China -->
+        
             <article class="res-card" data-budget="high">
                 <img src="8.jpg" alt="Royal China">
                 <div class="res-body">
@@ -194,7 +192,7 @@
                 </div>
             </article>
 
-            <!-- 9. Pirates Of Grill -->
+            
             <article class="res-card" data-budget="mid">
                 <img src="9.jpg" alt="Pirates Of Grill">
                 <div class="res-body">
@@ -212,7 +210,7 @@
                 </div>
             </article>
 
-            <!-- 10. Marieta -->
+        
             <article class="res-card" data-budget="mid">
                 <img src="10.jpg" alt="Marieta">
                 <div class="res-body">
@@ -230,7 +228,7 @@
                 </div>
             </article>
 
-            <!-- 11. PLATE -->
+        
             <article class="res-card" data-budget="high">
                 <img src="11.jpg" alt="PLATE">
                 <div class="res-body">
@@ -248,7 +246,7 @@
                 </div>
             </article>
 
-            <!-- 12. Civil Lines Spot -->
+
             <article class="res-card" data-budget="low">
                 <img src="12.jpg" alt="Civil Lines Restaurant">
                 <div class="res-body">
@@ -266,7 +264,7 @@
                 </div>
             </article>
 
-            <!-- 13. KLAP -->
+            
             <article class="res-card" data-budget="mid">
                 <img src="13.jpg" alt="KLAP">
                 <div class="res-body">
@@ -284,7 +282,7 @@
                 </div>
             </article>
 
-            <!-- 14. Dasaprakash -->
+            
             <article class="res-card" data-budget="mid">
                 <img src="14.jpg" alt="Dasaprakash">
                 <div class="res-body">
@@ -302,7 +300,7 @@
                 </div>
             </article>
 
-            <!-- 15. INJA -->
+            
             <article class="res-card" data-budget="high">
                 <img src="15.jpg" alt="INJA">
                 <div class="res-body">
@@ -331,10 +329,9 @@
         <p>Follow us on Instagram & Facebook <strong>@Tasterouter</strong></p>
     </footer>
 
-    <script>// Current year in footer
+    <script>
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// Mobile menu toggle
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
@@ -371,7 +368,7 @@ function filterRestaurants() {
     noResult.style.display = visibleCount === 0 ? "block" : "none";
 }
 
-// Budget filter click
+
 filterButtons.forEach(btn => {
     btn.addEventListener("click", () => {
         filterButtons.forEach(b => b.classList.remove("active"));
@@ -381,7 +378,7 @@ filterButtons.forEach(btn => {
     });
 });
 
-// Live search typing
+
 searchInput.addEventListener("keyup", filterRestaurants);</script>
 <style>
 	* {
@@ -397,7 +394,7 @@ body {
     line-height: 1.5;
 }
 
-/* Navbar */
+
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -456,7 +453,7 @@ body {
     color: #3E2723;
 }
 
-/* Banner */
+
 .page-banner {
     background: linear-gradient(135deg, #4E342E, #8D4004);
     color: #FFFFFF;
@@ -491,7 +488,7 @@ body {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
 
-/* Main Container & Filter Bar */
+
 .container {
     max-width: 1250px;
     margin: 40px auto;
@@ -536,7 +533,7 @@ body {
     color: #FFFFFF;
 }
 
-/* Cards Grid */
+
 .res-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
